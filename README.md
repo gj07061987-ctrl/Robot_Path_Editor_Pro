@@ -1,6 +1,6 @@
 # Standalone Path Editor
 
-Open `Path_Editor.html` directly in a current browser supporting WebGL2 and native popovers (current Chrome, Edge, Firefox or Safari). No server, installation or internet connection is required. The original combined app is independent of this folder.
+Open `Path_Editor.html` directly in a current browser supporting WebGL2 and native popovers (current Chrome, Edge, Firefox or Safari). No server, installation or internet connection is required. 
 
 ## User manual
 
